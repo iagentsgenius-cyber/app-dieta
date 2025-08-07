@@ -1,0 +1,21 @@
+{
+    "name": "Plan Abdomen Plano",
+    "short_name": "Plan Abdomen",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#4CAF50",
+    "description": "Tu plan de 7 días para reducir barriga con dietas y ejercicios.",
+    "icons": [
+        {
+            "src": "images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
